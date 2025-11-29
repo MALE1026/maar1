@@ -1,0 +1,5 @@
+{
+  "name": "RPS Shooter",
+  "description": "A unique blend of Rock-Paper-Scissors and vertical scrolling shooter. Adapt to random weapon changes and defeat falling enemies using the correct counter-types.",
+  "requestFramePermissions": []
+}
